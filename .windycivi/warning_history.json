@@ -1,0 +1,12 @@
+{
+  "2026-11-29": {
+    "warning_count": 1,
+    "error_count": 1,
+    "skipped_count": 0,
+    "sample_warnings": [
+      "09:51:27 WARNING openstates: Vote format is weird, skipping"
+    ],
+    "failure_type": "NONE",
+    "error_summary": ""
+  }
+}
